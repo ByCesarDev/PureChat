@@ -1,29 +1,41 @@
-{
-  "format_version": 2,
-  "header": {
-    "name": "PureChat (PMMPCore External Addon)",
-    "description": "Standalone PureChat Formatting Plugin for PMMPCore Framework",
-    "uuid": "d1e2f3a4-b5c6-7890-defa-1234567890bc",
-    "version": [1, 0, 0],
-    "min_engine_version": [1, 21, 0]
-  },
-  "modules": [
-    {
-      "type": "script",
-      "language": "javascript",
-      "uuid": "e2f3a4b5-c6d7-8901-efab-234567890bcd",
-      "entry": "scripts/main.js",
-      "version": [1, 0, 0]
-    }
-  ],
-  "dependencies": [
-    {
-      "module_name": "@minecraft/server",
-      "version": "2.10.0-beta"
-    },
-    {
-      "module_name": "@minecraft/server-ui",
-      "version": "2.1.0"
-    }
-  ]
+﻿{
+    "format_version":  2,
+    "header":  {
+                   "name":  "PureChat Plugin for PMMPCore",
+                   "description":  "Group-based chat formatting for PMMPCore Framework. Player prefix/suffix and nametag templates.",
+                   "uuid":  "d1e2f3a4-b5c6-7890-defa-1234567890bc",
+                   "version":  [
+                                   1,
+                                   0,
+                                   0
+                               ],
+                   "min_engine_version":  [
+                                              1,
+                                              21,
+                                              0
+                                          ]
+               },
+    "modules":  [
+                    {
+                        "type":  "script",
+                        "language":  "javascript",
+                        "uuid":  "e2f3a4b5-c6d7-8901-efab-234567890bcd",
+                        "entry":  "scripts/main.js",
+                        "version":  [
+                                        1,
+                                        0,
+                                        0
+                                    ]
+                    }
+                ],
+    "dependencies":  [
+                         {
+                             "module_name":  "@minecraft/server",
+                             "version":  "2.10.0-beta"
+                         },
+                         {
+                             "module_name":  "@minecraft/server-ui",
+                             "version":  "2.1.0"
+                         }
+                     ]
 }
